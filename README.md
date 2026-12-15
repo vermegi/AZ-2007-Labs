@@ -25,7 +25,7 @@ Use the links below; you do not need to interact with the diagram.
 
 | Option | Language | What to expect |
 | --- | --- | --- |
-| [Skillable](docs/setup/skillable.md) | C# only | Fully guided. Your trainer will provide you with a lab key and instructions on how to log in. (Do note that in some environments logging in to your corporate GitHub account might be blocked and you may need to use a personal GitHub account).|
+| [Skillable](docs/setup/skillable.md) | C# only | Fully guided. Your trainer will provide you with a lab key and instructions on how to log in. (Do note that in some environments logging in to your corporate GitHub account from the Skillable environment might be blocked and you may need to use a personal GitHub account).|
 | [Your computer + VS Code: C#](docs/setup/local-csharp.md) | C# | Official learn path C# exercises; local .NET toolchain. |
 | [Your computer + VS Code: Python](docs/setup/local-python.md) | Python | Official learn path Python variants; local Python toolchain. |
 | [Your computer + VS Code: Java](docs/setup/local-java-vscode.md) | Java | Experimental adaptation; local Java/Maven toolchain. |
